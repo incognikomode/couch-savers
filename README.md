@@ -45,6 +45,10 @@ If Remote Access has no password, `python tools/deploy.py <xbox-ip>` installs it
 
 It opens like any other app. Xbox doesn't let apps replace the built-in idle screensaver. If a heavier one looks choppy, change the app's type from App to Game in Dev Home.
 
+## Support
+
+Couch Savers is free. If you like it, you can [buy me a coffee on Ko-fi](https://ko-fi.com/incogniko).
+
 ## Add your own
 
 Each screensaver is one pixel shader in `src/savers.hlsl`. Write a new one, then add its name to `build.ps1` and `src/renderer.h`.
